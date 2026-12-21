@@ -4,6 +4,7 @@
 - Tema escuro forçado
 - Cinza escuro esmagado até o preto
 - Tons claros preservados
+- Correção da tela esverdeada e acinzentada do sapphire em 90 Hz
 - Botão de ação liga e desliga sem reiniciar
 - Desinstalar restaura o tema original
 - Android 10 ou superior, KernelSU ou Magisk
