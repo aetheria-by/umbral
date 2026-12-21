@@ -6,7 +6,7 @@ esac
 if [ "$API" -lt 29 ]; then
   abort "Umbral exige Android 10 ou superior."
 fi
-ui_print "Umbral r1"
+ui_print "Umbral r1.1"
 ui_print "Preto AMOLED no sistema inteiro."
 ui_print "Reinicie depois de instalar."
 set_perm_recursive "$MODPATH" 0 0 0755 0644
