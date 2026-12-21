@@ -19,7 +19,7 @@ apply_umbral() {
   setprop debug.hwui.force_dark true
   cmd uimode night yes >/dev/null 2>&1
   settings put secure ui_night_mode 2 >/dev/null 2>&1
-  if service call SurfaceFlinger 1015 i32 1 f 1.027 f 0 f 0 f 0 f 0 f 1.027 f 0 f 0 f 0 f 0 f 1.027 f 0 f -0.027 f -0.027 f -0.027 f 1 >/dev/null 2>&1; then
+  if service call SurfaceFlinger 1015 i32 1 f 1.0216 f 0 f 0 f 0 f 0 f 1.0216 f 0 f 0 f 0 f 0 f 1.0216 f 0 f -0.0216 f -0.0216 f -0.0216 f 1 >/dev/null 2>&1; then
     log "matriz ok"
   else
     log "matriz falhou"
